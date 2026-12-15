@@ -1,7 +1,7 @@
 {
   "username": "azmainur-rahman",
   "headerName": "AZMAINUR",
-  "role": "Full stack developer building AI & cloud software",
+  "role": "Full Stack Developer · AI, Web & Security",
   "location": "Dhaka, Bangladesh",
   "avatar": {
     "path": "profile/avatar.png",
@@ -50,32 +50,32 @@
   ],
   "projects": [
     {
-      "name": "CholoSikhai",
-      "url": "https://www.azmainurrahman.me",
-      "description": "AI-integrated learning platform with course workflows and study plans.",
-      "language": "Java",
-      "tags": ["Spring Boot", "React", "MongoDB"]
+      "name": "BYTECITY Night Watch",
+      "url": "https://github.com/azmainur-rahman/BYTECITY_AIHackathon_RUET_CSEFEST_2K27",
+      "description": "Real-time fraud rule engine built for Byte City AI Hackathon at RUET CSE Fest.",
+      "language": "JavaScript",
+      "tags": ["Fraud Engine", "AI Hackathon", "RUET"]
     },
     {
       "name": "Smart Parking Management",
       "url": "https://github.com/azmainur-rahman/smart-parking-management-system",
-      "description": "Full-stack parking platform with slot bookings, dashboards, and dynamic pricing.",
+      "description": "Full-stack parking reservation platform with real-time slot availability and dashboards.",
       "language": "JavaScript",
       "tags": ["Node.js", "Express", "MongoDB"]
     },
     {
       "name": "Elite Learner Academy",
       "url": "https://elitelearneracademy.org/",
-      "description": "Online IELTS CBT platform with timed mock exams and automated evaluation.",
-      "language": "TypeScript",
+      "description": "EdTech IELTS mock-exam platform with timed CBT tests, scoring, and progress tracking.",
+      "language": "JavaScript",
       "tags": ["MERN", "CBT", "EdTech"]
     },
     {
-      "name": "FredoCloud Hub",
-      "url": "https://github.com/azmainur-rahman",
-      "description": "Collaborative cloud workspace exploring real-time sync and modern architecture.",
+      "name": "SEU CampusMate",
+      "url": "https://www.azmainurrahman.me",
+      "description": "Student homepage utility with productivity tools and an integrated Resume Builder.",
       "language": "TypeScript",
-      "tags": ["Next.js", "PostgreSQL", "Socket.IO"]
+      "tags": ["React", "Resume Builder", "Tools"]
     }
   ],
   "links": [
@@ -90,9 +90,9 @@
       "icon": "linkedin"
     },
     {
-      "label": "X / Twitter",
-      "url": "https://x.com/azmainur_rahman",
-      "icon": "x"
+      "label": "Portfolio",
+      "url": "https://www.azmainurrahman.me",
+      "icon": "globe"
     },
     {
       "label": "Email",
