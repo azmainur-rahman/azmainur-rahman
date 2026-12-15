@@ -1068,10 +1068,7 @@ async function renderFooter(palette, font400Buf, font700Buf) {
 // README GENERATOR
 // ---------------------------------------------------------------------------
 function pictureTag(name, widthAttr, alt) {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${name}-dark.svg" />
-  <img src="./profile/cards/${name}-light.svg" width="${widthAttr}" alt="${escXml(alt)}" />
-</picture>`;
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${name}-dark.svg" /><img src="./profile/cards/${name}-light.svg" width="${widthAttr}" alt="${escXml(alt)}" /></picture>`;
 }
 
 function buildReadme(config) {
