@@ -55,7 +55,7 @@
     <g transform="translate(930, 74)">
       <rect x="0" y="0" width="306" height="56" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
       <text x="16" y="23" font-size="12" font-weight="400" class="text-muted">Total Contributions</text>
-      <text x="16" y="44" font-size="18" font-weight="700" class="text-main">1046</text>
+      <text x="16" y="44" font-size="18" font-weight="700" class="text-main">1047</text>
 
       <rect x="0" y="68" width="306" height="56" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
       <text x="16" y="91" font-size="12" font-weight="400" class="text-muted">Current Streak</text>
