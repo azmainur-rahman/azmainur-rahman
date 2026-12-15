@@ -1,0 +1,119 @@
+{
+  "username": "azmainur-rahman",
+  "headerName": "AZMAINUR",
+  "role": "Full stack developer building AI & cloud software",
+  "location": "Dhaka, Bangladesh",
+  "avatar": {
+    "path": "profile/avatar.png",
+    "crop": {
+      "left": 0.14,
+      "top": 0.09,
+      "width": 0.72,
+      "height": 0.72
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building CholoSikhai AI learning workflows",
+      "date": "today"
+    },
+    {
+      "message": "learn: skin-cancer CV fairness & system design",
+      "date": "this week"
+    },
+    {
+      "message": "ship: Elite Learner Academy IELTS CBT platform",
+      "date": "last month"
+    },
+    {
+      "message": "init: ICPC 2024 Asia Dhaka Regional & CSE journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "C", "icon": "c" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "React", "icon": "react" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "CholoSikhai",
+      "url": "https://www.azmainurrahman.me",
+      "description": "AI-integrated learning platform with course workflows and study plans.",
+      "language": "Java",
+      "tags": ["Spring Boot", "React", "MongoDB"]
+    },
+    {
+      "name": "Smart Parking Management",
+      "url": "https://github.com/azmainur-rahman/smart-parking-management-system",
+      "description": "Full-stack parking platform with slot bookings, dashboards, and dynamic pricing.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "Express", "MongoDB"]
+    },
+    {
+      "name": "Elite Learner Academy",
+      "url": "https://elitelearneracademy.org/",
+      "description": "Online IELTS CBT platform with timed mock exams and automated evaluation.",
+      "language": "TypeScript",
+      "tags": ["MERN", "CBT", "EdTech"]
+    },
+    {
+      "name": "FredoCloud Hub",
+      "url": "https://github.com/azmainur-rahman",
+      "description": "Collaborative cloud workspace exploring real-time sync and modern architecture.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "PostgreSQL", "Socket.IO"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/azmainur-rahman",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/azmainur-rahman/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "X / Twitter",
+      "url": "https://x.com/azmainur_rahman",
+      "icon": "x"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:kaziazmainurrahman@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
